@@ -1,0 +1,16 @@
+{
+  "name": "KYNTRA Agent HQ",
+  "short_name": "KYNTRA HQ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f1b16",
+  "theme_color": "#1f1b16",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
